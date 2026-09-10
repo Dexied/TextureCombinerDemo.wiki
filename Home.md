@@ -35,6 +35,7 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 * <img width="471" height="320" alt="image" src="https://github.com/user-attachments/assets/0ba0bde0-dd13-4501-94b3-c3f6977823b3" />
 
+***
 
 ## Working with the editor
 
@@ -70,6 +71,7 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 * <img width="1117" height="866" alt="image" src="https://github.com/user-attachments/assets/20b9daf9-6bf6-4990-a2ad-3474c69c15cf" />
 
+***
 
 ## Masks
 
@@ -93,6 +95,8 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 * As we can see, the texture has been applied to the text.
 
+***
+
 ## Effects
 
 * Using effects, we can modify the image within a specific area. Let's add an effect on top.
@@ -115,7 +119,7 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 * <img width="414" height="279" alt="image" src="https://github.com/user-attachments/assets/d94ab874-ba47-4993-8f7f-58b6d63016ef" />
 
-*
+***
 
 * You can also end the mask zone by specifying "Mask End" in the Mask Role.
 
@@ -127,9 +131,34 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 * Now, all subsequent layers will no longer be applied to the mask.
 
-* 
+***
 
-*
+## Additional mask
+
+* You can apply several masks in a row to achieve a more unique effect. Each subsequent mask complements the previous one.
+
+* For example, let's add a Noise image and use it as a mask.
+
+* <img width="503" height="329" alt="image" src="https://github.com/user-attachments/assets/beda9504-994b-40fb-9ee9-c655cf632667" />
+
+* <img width="415" height="504" alt="image" src="https://github.com/user-attachments/assets/3d78503c-bfa0-47a9-94cf-84f77df61440" />
+
+* Select the texture channels to be used for the mask.
+
+* <img width="853" height="894" alt="image" src="https://github.com/user-attachments/assets/e6651453-d532-4202-87bc-f3f2359c4a5f" />
+
+* As you can see, we now have two masks combined into one (text and noise texture).
+
+***
+
+## Texture export
+
+* Click Build Textures or Build Normals to build the texture.
+
+* <img width="582" height="146" alt="image" src="https://github.com/user-attachments/assets/d948d7c7-4d87-46f6-9d4b-3de28ad13e5d" />
+
+* <img width="958" height="689" alt="image" src="https://github.com/user-attachments/assets/3d59c4d8-56d0-44a6-a4e7-5a498839ab89" />
+
 
 ***
 ***
