@@ -25,7 +25,7 @@ If you downloaded the plugin from another source, place it in your project folde
 
 Let's put together a simple texture: an image with text overlaid on it.
 
-## Create TextureCombinerDataAsset
+## * Create TextureCombinerDataAsset
 
 Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tutorial.
 
@@ -37,7 +37,7 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 ***
 
-## Working with the editor
+## * Working with the editor
 
 * Open **TCDA_Tutorial**, and you will see an editor like this.
 
@@ -73,7 +73,7 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 ***
 
-## Masks
+## * Masks
 
 * You can use a texture or text as a mask to create unique images.
 
@@ -97,7 +97,7 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 ***
 
-## Effects
+## * Effects
 
 * Using effects, we can modify the image within a specific area. Let's add an effect on top.
 
@@ -133,7 +133,7 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 ***
 
-## Additional mask
+## * Additional mask
 
 * You can apply several masks in a row to achieve a more unique effect. Each subsequent mask complements the previous one.
 
@@ -151,7 +151,7 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 
 ***
 
-## Texture export
+## * Texture export
 
 * Click Build Textures or Build Normals to build the texture.
 
