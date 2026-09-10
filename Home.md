@@ -71,6 +71,65 @@ Create a DataAsset inheriting from TextureCombinerDataAsset and name it TCDA_Tut
 * <img width="1117" height="866" alt="image" src="https://github.com/user-attachments/assets/20b9daf9-6bf6-4990-a2ad-3474c69c15cf" />
 
 
+## Masks
+
+* You can use a texture or text as a mask to create unique images.
+
+*** 
+
+* Let's specify the Mask Role in our text settings.
+
+* <img width="1064" height="804" alt="image" src="https://github.com/user-attachments/assets/76c0b064-9b10-4907-a843-593f6b5f99c2" />
+
+* After this, the layer will become invisible, as it has turned into a mask.
+
+***
+
+* Let's add any other image on top. It will be automatically applied to the mask.
+
+* <img width="326" height="472" alt="image" src="https://github.com/user-attachments/assets/3be9327f-6075-4622-b12d-62cbb852d345" />
+
+* <img width="1158" height="1025" alt="image" src="https://github.com/user-attachments/assets/77ace74d-5cb0-4602-9a81-2122c25b0c93" />
+
+* As we can see, the texture has been applied to the text.
+
+## Effects
+
+* Using effects, we can modify the image within a specific area. Let's add an effect on top.
+
+* <img width="450" height="164" alt="image" src="https://github.com/user-attachments/assets/613f14fb-06ad-4ede-b220-695d8f40ec18" />
+
+* <img width="500" height="272" alt="image" src="https://github.com/user-attachments/assets/1d9ab7b5-7df6-4bb1-9d83-05c4e30fc674" />
+
+* <img width="414" height="560" alt="image" src="https://github.com/user-attachments/assets/e79a7bb3-dea7-43f8-a77a-6d00c0373ef3" />
+
+* <img width="721" height="832" alt="image" src="https://github.com/user-attachments/assets/0177221c-e92b-4662-873d-37afb42d1384" />
+
+* As we can see, our effect has been applied to the entire area.
+
+***
+
+* If you want the effect to apply only to the mask, set the mask's mode to UntilNextMask.
+
+* <img width="507" height="309" alt="image" src="https://github.com/user-attachments/assets/772a8d1c-c027-4648-bad6-6f2b643f46bb" />
+
+* <img width="414" height="279" alt="image" src="https://github.com/user-attachments/assets/d94ab874-ba47-4993-8f7f-58b6d63016ef" />
+
+*
+
+* You can also end the mask zone by specifying "Mask End" in the Mask Role.
+
+* <img width="503" height="262" alt="image" src="https://github.com/user-attachments/assets/40bff8ad-6e8c-4403-8cb0-fe415c11bf41" />
+
+* <img width="415" height="617" alt="image" src="https://github.com/user-attachments/assets/28f6faaf-dcd4-4d30-85bc-8878c661681f" />
+
+* <img width="718" height="804" alt="image" src="https://github.com/user-attachments/assets/7202f7db-aa64-48cc-ae40-45643e2b00bc" />
+
+* Now, all subsequent layers will no longer be applied to the mask.
+
+* 
+
+*
 
 ***
 ***
